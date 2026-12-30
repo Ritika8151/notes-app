@@ -73,3 +73,37 @@ docker stop notes-container
 
 ## Author
 Ritika
+
+
+## Run with Docker Compose
+
+1. Create a `.env` file using `.env.example`.
+2. Run the application and PostgreSQL database:
+
+```bash
+docker compose up --build -d
+```
+
+3. Check running services:
+
+```bash
+docker compose ps
+```
+
+4. Access the application:
+
+http://localhost:8000
+
+## API Endpoints
+
+- GET /notes - View all notes
+- POST /notes - Create a new note
+- GET /health - Check application health
+
+## Stop Services
+
+```bash
+docker compose down
+```
+
+PostgreSQL data is stored in a named Docker volume and persists across container restarts.
