@@ -1,8 +1,7 @@
-[![Python CI Pipeline](https://github.com/Ritika8151/notes-app/actions/workflows/ci.yml/badge.svg)](https://github.com/Ritika8151/notes-app/actions/workflows/ci.yml)
 # Notes App – Flask + Docker
 
 A simple Notes Web App built using Python Flask and Docker.
-
+[![Python CI Pipeline](https://github.com/Ritika8151/notes-app/actions/workflows/ci.yml/badge.svg)](https://github.com/Ritika8151/notes-app/actions/workflows/ci.yml)
 ## Features
 - Welcome message at `/`
 - View notes at `/notes`
