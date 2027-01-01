@@ -1,6 +1,7 @@
 
 import os
 import time
+
 import psycopg2
 from flask import Flask, jsonify, request
 
@@ -35,7 +36,7 @@ def create_table():
             print("Waiting for database...")
             time.sleep(3)
 
-    raise Exception("Could not connect to database")
+    raise RuntimeError("Could not connect to database")
 
 @app.route("/")
 def home():
